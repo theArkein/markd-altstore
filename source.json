@@ -1,0 +1,39 @@
+{
+  "name": "markd",
+  "subtitle": "Mark the days that matter.",
+  "description": "Test copies of markd for friends, before it's on the App Store.",
+  "iconURL": "https://raw.githubusercontent.com/theArkein/markd-altstore/main/icon.png",
+  "tintColor": "#E3A83B",
+  "nsfw": false,
+  "featuredApps": ["com.sarad.markd.free"],
+  "apps": [
+    {
+      "name": "markd",
+      "bundleIdentifier": "com.sarad.markd.free",
+      "developerName": "Sarad",
+      "subtitle": "Mark the days that matter.",
+      "localizedDescription": "A scrapbook of the days that shaped you and the people around you. Look back on them. Look forward to them.\n\nThis is a test copy. Everything you add stays on this phone: there is no account and no backup yet. If the app is deleted, your marks go with it, so keep AltStore or SideStore refreshing it.",
+      "iconURL": "https://raw.githubusercontent.com/theArkein/markd-altstore/main/icon.png",
+      "tintColor": "#E3A83B",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-13",
+          "localizedDescription": "First test copy.",
+          "downloadURL": "https://github.com/theArkein/markd-altstore/releases/download/v0.1.0-build1/markd.ipa",
+          "size": 18829986,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "markd uses the camera only when you take a photo for a mark. It stays on your phone."
+        }
+      }
+    }
+  ],
+  "news": []
+}
