@@ -5,7 +5,9 @@
   "iconURL": "https://raw.githubusercontent.com/theArkein/markd-altstore/main/icon.png",
   "tintColor": "#E3A83B",
   "nsfw": false,
-  "featuredApps": ["com.sarad.markd.free"],
+  "featuredApps": [
+    "com.sarad.markd.free"
+  ],
   "apps": [
     {
       "name": "markd",
@@ -17,6 +19,15 @@
       "tintColor": "#E3A83B",
       "category": "lifestyle",
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-17",
+          "localizedDescription": "Quicker add-mark sheet, finding days in your photos, and sheets that ask before losing your work.",
+          "downloadURL": "https://github.com/theArkein/markd-altstore/releases/download/v0.1.0-build2/markd.ipa",
+          "size": 18180776,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "1",
