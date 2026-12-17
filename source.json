@@ -14,11 +14,20 @@
       "bundleIdentifier": "com.sarad.markd.free",
       "developerName": "Sarad",
       "subtitle": "Mark the days that matter.",
-      "localizedDescription": "A scrapbook of the days that shaped you and the people around you. Look back on them. Look forward to them.\n\nThis is a test copy. Everything you add stays on this phone: there is no account and no backup yet. If the app is deleted, your marks go with it, so keep AltStore or SideStore refreshing it.",
+      "localizedDescription": "A scrapbook of the days that shaped you and the people around you. Look back on them. Look forward to them.\n\nThis is a test copy. Your book lives on this phone. Sign in with your email and markd keeps a copy in your account (stored in the EU), so a new phone or a reinstall gets it back. Without signing in, deleting the app deletes your marks, so keep AltStore or SideStore refreshing it.",
       "iconURL": "https://raw.githubusercontent.com/theArkein/markd-altstore/main/icon.png",
       "tintColor": "#E3A83B",
       "category": "lifestyle",
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "3",
+          "date": "2026-12-17",
+          "localizedDescription": "Sign in with your email and markd keeps your book safe in your account, so a new phone or a reinstall gets it back.",
+          "downloadURL": "https://github.com/theArkein/markd-altstore/releases/download/v0.1.0-build3/markd.ipa",
+          "size": 18180918,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "2",
